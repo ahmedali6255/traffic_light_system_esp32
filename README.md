@@ -2,7 +2,7 @@
 
 A beginner embedded systems project built using an ESP32 development board and three LEDs. The LEDs simulate a basic traffic signal by turning on in sequence.
 
-[ESP32 traffic light circuit on a breadboard](circuit-top-view.jpg)
+![ESP32 traffic light circuit on a breadboard](circuit-top-view.jpg)
 
 ## Project Overview
 
